@@ -1,0 +1,27 @@
+2025-07-03 12:07:11,603 - INFO - Loading known faces from known_faces
+2025-07-03 12:07:11,603 - WARNING - No known faces loaded - operating in detection-only mode
+2025-07-03 12:07:11,603 - INFO - Starting face recognition system
+2025-07-03 12:07:14,614 - INFO - No faces detected for timeout period
+2025-07-03 12:07:15,708 - INFO - Program ended. Reason: No faces detected for timeout period
+2025-07-03 12:20:21,308 - INFO - Loading known faces from known_faces
+2025-07-03 12:20:21,308 - WARNING - No known faces loaded - operating in detection-only mode
+2025-07-03 12:20:21,308 - INFO - Starting face recognition system
+2025-07-03 12:20:22,832 - ERROR - Failed to read frame from webcam
+2025-07-03 12:20:37,735 - INFO - Program ended. Reason: User quit
+2025-07-03 12:24:13,082 - INFO - Loading known faces from known_faces
+2025-07-03 12:24:13,082 - WARNING - No known faces loaded - operating in detection-only mode
+2025-07-03 12:24:13,082 - INFO - Starting face recognition system
+2025-07-03 12:24:16,113 - INFO - No faces detected for timeout period
+2025-07-03 12:24:17,158 - INFO - Program ended. Reason: No faces detected for timeout period
+2025-07-03 16:23:57,989 - INFO - Loading known faces from known_faces
+2025-07-03 16:23:57,990 - WARNING - No known faces loaded - operating in detection-only mode
+2025-07-03 16:23:57,990 - INFO - Starting face recognition system
+2025-07-03 16:24:01,027 - INFO - No faces detected for timeout period
+2025-07-03 16:24:02,030 - INFO - Program ended. Reason: No faces detected for timeout period
+2025-07-03 16:24:02,046 - INFO - 127.0.0.1 - - [03/Jul/2025 16:24:02] "GET /recognize HTTP/1.1" 200 -
+2025-07-03 16:25:34,029 - INFO - Loading known faces from known_faces
+2025-07-03 16:25:34,029 - WARNING - No known faces loaded - operating in detection-only mode
+2025-07-03 16:25:34,029 - INFO - Starting face recognition system
+2025-07-03 16:25:37,071 - INFO - No faces detected for timeout period
+2025-07-03 16:25:38,088 - INFO - Program ended. Reason: No faces detected for timeout period
+2025-07-03 16:25:38,088 - INFO - 127.0.0.1 - - [03/Jul/2025 16:25:38] "GET /recognize HTTP/1.1" 200 -

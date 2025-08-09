@@ -1,0 +1,30 @@
+{
+    "known_faces_dir": "known_faces",
+    "frame_resize_factor": 0.25,
+    "display_durations": {
+        "success": 2000,
+        "unknown": 3000,
+        "no_face": 1000
+    },
+    "colors": {
+        "text_success": [0, 0, 0],
+        "box_success": [0, 255, 0],
+        "text_fail": [255, 255, 255],
+        "box_fail": [0, 0, 255]
+    },
+    "timeouts": {
+        "no_face": 3,
+        "unknown_face": 2
+    },
+    "face_recognition": {
+        "model": "hog",
+        "tolerance": 0.6,
+        "jitter": 1,
+        "alternate_model": "cnn"
+    },
+    "logging": {
+        "enabled": true,
+        "file": "face_recognition.log",
+        "level": "info"
+    }
+}
